@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>DNSProtocol</key>
+      <string>HTTPS</string>
+      <key>ServerURL</key>
+      <string>https://dns.adguard-dns.com/dns-query</string>
+      <key>PayloadDescription</key>
+      <string>DNS chiffré AdGuard DNS public avec blocage des publicités et traqueurs.</string>
+      <key>PayloadDisplayName</key>
+      <string>AdGuard DNS (filtrage par défaut)</string>
+      <key>PayloadIdentifier</key>
+      <string>lol.seekit.iosnetworkprofile.dns.adguard</string>
+      <key>PayloadType</key>
+      <string>com.apple.dnsSettings.managed</string>
+      <key>PayloadUUID</key>
+      <string>4283EA12-9831-44CD-A0AA-2C6DE714685A</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+    </dict>
+  </array>
+  <key>PayloadDescription</key>
+  <string>Configure le DNS chiffré AdGuard DNS sur les appareils Apple compatibles.</string>
+  <key>PayloadDisplayName</key>
+  <string>iOS Network Profile — AdGuard DNS</string>
+  <key>PayloadIdentifier</key>
+  <string>lol.seekit.iosnetworkprofile.adguard</string>
+  <key>PayloadOrganization</key>
+  <string>iOS Network Profile</string>
+  <key>PayloadRemovalDisallowed</key>
+  <false/>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadUUID</key>
+  <string>2BBBD0F1-5521-41DC-81B8-DBFE95CC8D2C</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+</dict>
+</plist>
